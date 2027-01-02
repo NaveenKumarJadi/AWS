@@ -11,6 +11,7 @@
 	<groupId>com.naveen</groupId>
 	<artifactId>SB_application</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<packaging>war</packaging>
 	<name>SB_application</name>
 	<description>sb application for aws practice</description>
 	<url/>
