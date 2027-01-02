@@ -11,7 +11,7 @@ public class SbApplication extends SpringBootServletInitializer {
 
 	@Override
     protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {
-        return application.sources(DemoApplication.class);
+        return application.sources(SbApplication.class);
     }
 
    	public static void main(String[] args) {
